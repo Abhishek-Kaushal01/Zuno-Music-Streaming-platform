@@ -1,4 +1,4 @@
-# 🎵 Mume — Music Player
+# 🎵 Zuno — Music Player
 
 <div align="center">
 
@@ -8,8 +8,6 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
 **A feature-rich React Native (Expo) music streaming app powered by the JioSaavn API**
-
-[Download APK](#-download--installation) • [Features](#-features) • [Build APK](#-building-the-apk) • [Architecture](#-architecture) • [Tech Stack](#-tech-stack) • [Developer](#-developer)
 
 </div>
 
@@ -42,23 +40,6 @@
 
 ---
 
-## � Download & Installation
-
-### Option 1: Download APK (Recommended for Users)
-
-**Download the latest APK directly from GitHub Releases:**
-
-[![Download APK](https://img.shields.io/badge/Download-APK-F5A623?style=for-the-badge&logo=android&logoColor=white)](https://github.com/kinshukkush/MUME-MUSIC-STREAMER/releases/latest)
-
-1. Go to the [Releases page](https://github.com/kinshukkush/MUME-MUSIC-STREAMER/releases/latest)
-2. Download the latest `.apk` file
-3. Install on your Android device
-4. Enjoy! 🎵
-
-> **Note:** You may need to enable "Install from Unknown Sources" in your Android settings
-
----
-
 ### Option 2: Run from Source (For Developers)
 
 #### Prerequisites
@@ -74,10 +55,10 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/kinshukkush/MUME-MUSIC-STREAMER.git
+git clone https://github.com/Abhishek-Kaushal01/Zuno-Music-Streaming-platform.git
 
 # Navigate to project directory
-cd MUME-MUSIC-STREAMER
+cd Zuno-MUSIC-STREAMER
 
 # Install dependencies
 npm install
@@ -247,28 +228,5 @@ src/
 
 ---
 
-## 👨‍💻 Developer
-
-<div align="center">
-
-### **Kinshuk Saxena**
-
-Full Stack Developer | React Native Enthusiast | Music Lover
-
-[![GitHub](https://img.shields.io/badge/GitHub-kinshukkush-181717?style=for-the-badge&logo=github)](https://github.com/kinshukkush)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kinshuk--saxena-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kinshuk-saxena-/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-frontend-mu-snowy.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-kinshuksaxena3%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kinshuksaxena3@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%209057538521-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919057538521)
-
-</div>
-
----
-
-<div align="center">
-
-**Made with ❤️ and 🎵 by Kinshuk Saxena**
-
-⭐ Star this repo if you like it!
 
 </div>
