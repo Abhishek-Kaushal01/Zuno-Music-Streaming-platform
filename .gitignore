@@ -1,0 +1,38 @@
+node_modules/
+.expo/
+dist/
+build/
+.DS_Store
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+*.keystore
+*.apk
+*.aab
+.env
+.env.*
+!.env.example
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+android/
+ios/
+web-build/
+.idea/
+.vscode/settings.json
+
+# Development documentation
+ASSETS_GUIDE.md
+demo_video.md
+explanation.md
+
+# Logs
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
